@@ -1,0 +1,8 @@
+{
+  "name": "Bluxton Hill Hotel",
+  "description": "A premium, clean, luxury, and fully responsive boutique hotel website for Bluxton Hill Hotel in Nigeria, where refined serenity meets contemporary African luxury.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
